@@ -6,5 +6,10 @@ public:
     double subtract(double a, double b);
     double multiply(double a, double b);
     double divide(double a, double b);
+// Advanced mathematical operations (new features)
+    double power(double base, double exponent);
+    double squareRoot(double value);
+    int factorial(int n);
+
 };
 #endif
